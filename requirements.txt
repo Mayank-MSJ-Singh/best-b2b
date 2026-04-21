@@ -1,0 +1,7 @@
+streamlit
+openai
+duckduckgo-search
+pydantic
+aiohttp
+beautifulsoup4
+nest-asyncio
